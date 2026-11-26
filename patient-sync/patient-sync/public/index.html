@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Real-Time Patient Data Sync</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🏥 Real-Time Patient Data Synchronization</h1>
+    <div><span id="conn" class="pill off">Offline</span> <span id="clients" class="pill">0 clients</span></div>
+  </header>
+  <div id="alertBar" class="alert hidden"></div>
+  <main>
+    <section>
+      <h2>Add Patient</h2>
+      <form id="addForm">
+        <input name="name" placeholder="Full name" required />
+        <input name="age" type="number" placeholder="Age" required min="0" max="120" />
+        <select name="gender"><option>M</option><option>F</option><option>O</option></select>
+        <input name="ward" placeholder="Ward" />
+        <button>Admit</button>
+      </form>
+      <h2>Patients</h2>
+      <div id="patients" class="grid"></div>
+    </section>
+    <aside>
+      <h2>Activity Log</h2>
+      <ul id="log"></ul>
+    </aside>
+  </main>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

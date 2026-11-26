@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+body{font-family:system-ui,sans-serif;margin:0;background:#f3f6fa;color:#1d2733}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 24px;background:#0b5ed7;color:#fff}
+header h1{font-size:20px;margin:0}
+.pill{padding:3px 10px;border-radius:12px;font-size:12px;background:#ffffff33}
+.pill.on{background:#198754}.pill.off{background:#dc3545}
+main{display:grid;grid-template-columns:1fr 300px;gap:20px;padding:20px}
+@media(max-width:800px){main{grid-template-columns:1fr}}
+form{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+input,select,button{padding:8px;border:1px solid #c5ccd6;border-radius:6px;font-size:14px}
+button{background:#0b5ed7;color:#fff;border:0;cursor:pointer}
+button.danger{background:#dc3545}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:#fff;border-radius:10px;padding:14px;border-left:6px solid #198754;box-shadow:0 1px 4px #0001;transition:background .4s}
+.card.Warning{border-color:#fd7e14}.card.Critical{border-color:#dc3545;background:#fff1f1}
+.card.flash{background:#e7f1ff}
+.card h3{margin:0 0 4px}.meta{font-size:12px;color:#667}
+.vitals{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:10px 0}
+.vitals div{background:#f3f6fa;padding:6px;border-radius:6px;font-size:13px}
+.vitals b{font-size:16px}
+.badge{float:right;font-size:11px;padding:2px 8px;border-radius:10px;color:#fff;background:#198754}
+.Warning .badge{background:#fd7e14}.Critical .badge{background:#dc3545}
+.alert{background:#dc3545;color:#fff;padding:10px 24px;font-weight:600}.hidden{display:none}
+aside ul{list-style:none;padding:0;margin:0;font-size:13px}
+aside li{background:#fff;margin-bottom:6px;padding:8px;border-radius:6px}
+aside small{color:#667;display:block}
